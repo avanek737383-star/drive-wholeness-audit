@@ -42,6 +42,13 @@ In Progress — started December 22, 2026. The first full comb of both
 drives is running; results land as follow-ups in the portfolio entry
 and as version bumps here.
 
+**v0.1.1 (December 22, 2026, evening):** ONETB-only extras back-synced
+per Andrew's decision (back-sync unless older video game files replaced
+by newer ones; none found). Of 219 candidates, 204 were already on
+ONEFIVE as duplicates and were held; 5 files were copied ONETB →
+ONEFIVE with SHA-256 verified. See
+[BACKSYNC-2026-12-22.md](BACKSYNC-2026-12-22.md).
+
 Portfolio entry:
 https://andrewtvanekportfolio.online/projects.html#drive-wholeness-audit-title
 
